@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grid Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200 flex justify-center items-center min-h-screen">
+
+  <div class="bg-gray-100 p-8 rounded-xl w-[800px]">
+    
+    <div class="grid grid-cols-3 gap-6 text-center text-white font-semibold">
+
+      <!-- Row 1 -->
+      <div class="bg-pink-300 py-8 rounded-xl">01</div>
+      <div class="bg-pink-300 py-8 rounded-xl">02</div>
+      <div class="bg-pink-300 py-8 rounded-xl">03</div>
+
+      <!-- Row 2 -->
+      <div class="bg-pink-700 py-8 rounded-xl col-span-2">04</div>
+      <div class="bg-pink-300 py-8 rounded-xl">05</div>
+
+      <!-- Row 3 -->
+      <div class="bg-pink-300 py-8 rounded-xl">06</div>
+      <div class="bg-pink-700 py-8 rounded-xl col-span-2">07</div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
